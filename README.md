@@ -1,2 +1,2 @@
 # trench files
-Mincraft mapand mod files for trench
+Mincraft map and mod files for trench
