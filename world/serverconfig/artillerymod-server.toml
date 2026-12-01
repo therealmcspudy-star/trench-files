@@ -1,0 +1,5 @@
+#Allow HE and HEAT craters when mobGriefing allows terrain damage.
+explosiveCraters = true
+#Allow AP rounds to break blocks in artillerymod:ap_fragile.
+apBreaksFragileBlocks = true
+
