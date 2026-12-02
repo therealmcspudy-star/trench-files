@@ -1,0 +1,28 @@
+essential
+https://www.curseforge.com/minecraft/mc-mods/historical-artillery
+https://modrinth.com/mod/cloth-config
+https://modrinth.com/mod/collective/versions
+https://modrinth.com/mod/connector/versions
+https://modrinth.com/mod/curios/versions
+https://modrinth.com/mod/fabric-api
+https://www.curseforge.com/minecraft/mc-mods/framework
+https://modrinth.com/mod/geckolib/versions
+https://modrinth.com/mod/ingeniumapi
+https://modrinth.com/mod/kotlin-for-forge
+https://modrinth.com/mod/landmines/versions
+https://modrinth.com/mod/minetraps
+https://modrinth.com/mod/musket-mod/versions
+https://modrinth.com/mod/oldcannons
+https://modrinth.com/mod/respawn-delay/versions
+https://modrinth.com/mod/scorched-guns-2-asyasyas-ww1-weaponry
+https://modrinth.com/mod/scorched-guns-2
+https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-core-lib
+
+
+non-essential
+https://axiom.moulberry.com/
+https://modrinth.com/mod/barriers-dont-block-rain
+https://www.curseforge.com/minecraft/mc-mods/crawl-on-demand
+https://modrinth.com/mod/e4mc (Highly recommended for joining friends on a non dedicated server)
+https://www.curseforge.com/minecraft/mc-mods/embeddium (Improves performance drastically)
+https://modrinth.com/mod/replaymod
