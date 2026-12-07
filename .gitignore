@@ -1,0 +1,5 @@
+# Remove player *.dat files so that testing player states are not
+# replicated on other servers.
+world/advancements/*
+world/playerdata/*
+world/stats/*
